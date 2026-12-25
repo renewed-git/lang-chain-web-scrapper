@@ -1,4 +1,4 @@
-# Polite LLM Scraper
+#LLM Scraper
 
 [![tests](https://github.com/renewed-git/python-starter/actions/workflows/tests.yml/badge.svg)](https://github.com/renewed-git/python-starter/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
