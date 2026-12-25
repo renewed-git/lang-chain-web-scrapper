@@ -21,25 +21,8 @@ python -m scraper extract https://books.toscrape.com/ --schema books --out books
 
 ## How it works
 
-```
- your goal
-     |
-     v
-+-----------+   tool calls   +-------------------+   HTTP   +---------+
-| GPT agent | -------------> | read_page         | -------> | website |
-| (LangChain| <------------- | list_links        | <------- |         |
-|  create_  |   page text    | pages_visited     |          +---------+
-|  agent)   |                +---------+---------+
-+-----------+                          |
-     |                       every request goes through
-     v                                 v
-  answer /                 +-------------------------+
-  JSON                     | PoliteFetcher           |
-                           | robots.txt, rate limit, |
-                           | backoff, cache, page    |
-                           | limit, CAPTCHA stop     |
-                           +-------------------------+
-```
+<img width="1344" height="756" alt="0295e953-45c7-4301-a8d5-a5ab2148ad48" src="https://github.com/user-attachments/assets/fb4ecd30-49b4-4c5c-bcaf-41a64ce3cc8d" />
+
 
 The AI never touches the network directly. It can only call three tools, and
 every tool goes through `PoliteFetcher`, so no decision the model makes can skip
